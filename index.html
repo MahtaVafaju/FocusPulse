@@ -5,14 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./public/src/css/input.css" />
     <title>FocusPulse</title>
+    <style>
+      body{
+        height: 2000px;
+      }
+    </style>
   </head>
   <body>
-    <!--header-->
-    <div
-      class="header w-full h-[77px] flex justify-center items-center bg-white/70 border-b border-[#E8E8F1]"
-    >
-      <header class="w-[1120px] h-[44px] flex justify-between items-center">
-        <div class="logo flex justify-center items-center gap-[8px]">
+     <!--header-->
+    <header class="w-full h-[70px] md:h-[77px]  flex justify-center items-center border-b border-[#E8E8F1]  ">
+        <div class="flex  justify-between items-center md:w-[1120px] w-full h-[inherit]  md:gap-[20px] p-[16px] md:p-[0]">
+           <div class="logo flex justify-center items-center gap-[8px]">
           <img
             class="w-[32px] h-[32px]"
             src="./public/images/logo.svg"
@@ -22,11 +25,8 @@
             FocusPulse
           </h1>
         </div>
-        <div class="menu w-[282px] h-[20px] flex justify-center items-center">
-          <nav
-            class="w-[282px] h-[20px] gap-[40px] flex flex-row justify-between items-center gap-[40px]"
-          >
-            <a
+        <nav class="hidden md:flex justify-between items-center gap-[40px] w-[282px]">
+          <a
               href="#"
               class="text-[14px] font-medium leading-[20px] text-[#535770] capitalize"
               >features</a
@@ -41,14 +41,13 @@
               class="text-[14px] font-medium leading-[20px] text-[#535770] capitalize"
               >reviwes</a
             >
-          </nav>
-        </div>
+        </nav>
         <div
-          class="download__button w-[157px] h-[44px] bg-[#4F46D0] rounded-[12px] flex justify-center items-center"
+          class="hidden download__button w-[157px] h-[44px] bg-[#4F46D0] rounded-[12px] md:flex justify-center items-center"
         >
           <a
             href="#"
-            class="text-[#FFFFFF] capitalize text-[14px] leading-[20px] font-semibold flex justify-center items-center gap-[10px]"
+            class=" text-[#FFFFFF] capitalize text-[14px] leading-[20px] font-semibold md:flex justify-center items-center gap-[10px]"
           >
             download app
             <svg
@@ -68,9 +67,16 @@
             </svg>
           </a>
         </div>
-      </header>
-    </div>
-    <!--header-->
+        <button class="hamburger__menu md:hidden">
+          <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.5 6.125H17.5M3.5 10.5H17.5M3.5 14.875H17.5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke="#15172B"/>
+</svg>
+
+        </button>
+
+        </div>
+    </header>
+ <!--header-->
     <!--hero-->
     <div class="hero__wrapper w-full h-[115px] pt-[80px] flex flex-col items-center gap-[48px]">
       <!--Hero introduction-->
@@ -95,9 +101,9 @@
           </h1>
         </div>
         <div>
-          <h1  class="text-[#15172B] font-bold text-[80px] leading-[82px] text-center">Find your focus.</br> <span class="text-[#4F46D0] font-bold text-[80px] leading-[82px] text-center">Own your time.</span></h1>
+          <h1  class="text-[#15172B] font-bold md:text-[80px] text-[42px] leading-[47px] md:leading-[82px] text-center">Find your focus.</br> <span class="text-[#4F46D0] font-bold md:text-[80px] text-[42px]  leading-[47px] md:leading-[82px] text-center">Own your time.</span></h1>
         </div>
-        <div class="w-[580px] h-[56px]"><p  class="text-[#535770] font-medium text-[18px] leading-[28px] text-center">A calmer way to work. Run focus sessions, track your time, and see where your attention goes.</p></div>
+        <div class="w-[342px] md:w-[580px] md:h-[56px] "><p  class="text-[#535770] font-medium text-[12px] md:text-[18px] leading-[25px] md:leading-[28px] text-center">A calmer way to work. Run focus sessions, track your time, and see where your attention goes.</p></div>
         <div class="hero__intro__last__buttons w-[322px] h-[44px]  flex justify-between">
           <div class="w-[250px] h-[44px] bg-[#4F46D0] rounded-[12px] flex justify-center gap-x-[5px] items-center px-[16px] py-[12px] ">
             <a href="#" class="capitalize text-[14px] leading-[20px] font-semibold text-white text-center"> get started for free</a>
@@ -117,9 +123,10 @@
       </div>
       <!--Hero introduction-->
       <!--Product preview · How it works-->
-      <div class="product__preview w-[1120px] h-[543px]  bg-gradient-to-r from-[#F7F6FF] to-[#DFE0FF] bg-cover bg-center from-[#DFE0FF] to-[#F7F6FF] pt-[48px] rounded-[24px] flex justify-center items-center py-[20px] box-border"> 
+      <div class="product__preview md:w-[1120px] w-[342px] md:h-[543px] h-[350px] bg-gradient-to-r from-[#F7F6FF] to-[#DFE0FF] bg-cover bg-center md:pt-[48px] rounded-[24px] flex justify-center items-center pt-[16px] pb-[13px] md:py-[20px] box-border"> 
         <div class="flex flex-col justify-center items-center "> 
-          <img src="./public/images/FocusPulse desktop window.png" alt="" class="w-[944px] h-[433px]">
+          <img src="./public/images/FocusPulse desktop window.png" alt="" class=" hidden md:w-[944px] md:h-[433px] md:object-cover md:flex">
+          <img src="./public/images/FocusPulse desktop windowmobile .png" class="md:hidden" alt="">
           <div class="flex justify-center items-center">
             <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M1.25 7.5H4.375L6.25 3.125L8.75 11.875L10.625 7.5H13.75" stroke-width="1.09375" stroke-linecap="round" stroke-linejoin="round" stroke="#4F46D0"/>
