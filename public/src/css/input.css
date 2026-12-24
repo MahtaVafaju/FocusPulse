@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+.faq__question__open {
+  background-color: #FAF9FF;
+  border: 1px solid #DDD9FD;
+  border-bottom: 0;
+  box-sizing: border-box;
+  border-radius: 14px 14px 0 0 ;
+}
+.faq__icon__open{
+
+    background-color: #EFEDFF ;
+    color: #4F46D0;
+    border-radius: 8px; 
+}
