@@ -1,8 +1,10 @@
-let faq__items = document.querySelectorAll(".faq__item");
+// ---------- FAQ Accordion ----------
+
+const faq__items = document.querySelectorAll(".faq__item");
 faq__items.forEach((item) => {
-  let question = item.querySelector(".faq__question");
-  let answer = item.querySelector(".faq__answer");
-  let icon = item.querySelector(".faq__icon");
+  const question = item.querySelector(".faq__question");
+  const answer = item.querySelector(".faq__answer");
+  const icon = item.querySelector(".faq__icon");
 
   question.addEventListener("click", function () {
     faq__items.forEach((otherItem) => {
@@ -33,3 +35,12 @@ faq__items.forEach((item) => {
     }
   });
 });
+// ---------- FAQ Accordion ----------
+
+// ---------- Mobile Menu  ----------
+const hamburger__menu = document.querySelector(".hamburger__menu");
+const mobile__menu = document.querySelector(".mobile__menu");
+mobile__menu.addEventListener("click", function () {
+  mobile__menu.classList.toggle("-translate-y-[130%]");
+});
+// ---------- Mobile Menu  ----------
