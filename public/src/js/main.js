@@ -39,8 +39,18 @@ faq__items.forEach((item) => {
 
 // ---------- Mobile Menu  ----------
 const hamburger__menu = document.querySelector(".hamburger__menu");
-const mobile__menu = document.querySelector(".mobile__menu");
-mobile__menu.addEventListener("click", function () {
-  mobile__menu.classList.toggle("-translate-y-[130%]");
+const mobile__menu__popup = document.querySelector(".mobile__menu__popup");
+
+hamburger__menu.addEventListener("click", function () {
+  if (mobile__menu__popup.classList.contains("menu__is__open")) {
+    mobile__menu__popup.classList.remove("menu__is__open");
+    mobile__menu__popup.classList.remove("-translate-y-[0]");
+    mobile__menu__popup.classList.add("-translate-y-[130%]");
+  } else {
+    mobile__menu__popup.classList.add("menu__is__open");
+    mobile__menu__popup.classList.remove("-translate-y-[130%]");
+    mobile__menu__popup.classList.add("-translate-y-[0]");
+  }
 });
+
 // ---------- Mobile Menu  ----------
