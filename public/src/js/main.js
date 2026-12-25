@@ -56,8 +56,44 @@ hamburger__menu.addEventListener("click", function () {
 // ---------- Mobile Menu  ----------
 
 // ---------- Toggle Theme  ----------
-const theme__button = document.querySelector(".theme__button");
-theme__button.addEventListener("click", function(){
-  document.body.classList.toggle("dark__mode")
-})
+
+// const theme__button = document.querySelector(".theme__button");
+// theme__button.addEventListener("click", function(){
+//   document.body.classList.toggle("dark__mode")
+// })
+// ---------- Toggle Theme ----------
+
+const themeToggle = document.querySelector("#theme-toggle");
+const body = document.body;
+
+if (themeToggle) {
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "dark") {
+    body.classList.add("dark__mode");
+  }
+
+  updateToggle();
+
+  themeToggle.addEventListener("click", () => {
+    body.classList.toggle("dark__mode");
+
+    const isDark = body.classList.contains("dark__mode");
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+
+    updateToggle();
+  });
+
+  function updateToggle() {
+    const isDark = body.classList.contains("dark__mode");
+
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "فعال‌کردن حالت روشن" : "فعال‌کردن حالت تاریک"
+    );
+  }
+}
+
 // ---------- Toggle Theme  ----------
+

@@ -28,7 +28,47 @@
           <h1 class="font-bold text-[19px] text-brand-dark leading-[24px]">
             FocusPulse
           </h1>
-          <button class="theme__button">Toggle theme</button>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="فعال‌کردن حالت تاریک"
+            aria-pressed="false"
+          >
+            <span class="theme-toggle__thumb" aria-hidden="true"></span>
+
+            <!-- خورشید -->
+            <svg
+              class="theme-toggle__icon theme-toggle__sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              ></path>
+            </svg>
+
+            <!-- ماه -->
+            <svg
+              class="theme-toggle__icon theme-toggle__moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.4 15.4A8.5 8.5 0 0 1 8.6 3.6 8.5 8.5 0 1 0 20.4 15.4Z"
+              ></path>
+            </svg>
+          </button>
         </div>
         <nav
           class="hidden md:flex justify-between items-center gap-[40px] w-[282px]"
@@ -174,7 +214,7 @@
                 </svg>
               </div>
               <div
-                class="flex justify-between mobile__menu__items items-center w-full py-[16px] border-b box-border border-[#EAE7FA] "
+                class="flex justify-between mobile__menu__items items-center w-full py-[16px] border-b box-border border-[#EAE7FA]"
               >
                 <a
                   href="#"
@@ -234,7 +274,9 @@
             <circle cx="3" cy="3" r="3" fill="#6366F1" />
           </svg>
 
-          <h1 class="hero__top__button font-semibold text-[#453AB9] text-[12px] leading-[18px]">
+          <h1
+            class="hero__top__button font-semibold text-[#453AB9] text-[12px] leading-[18px]"
+          >
             v2.0 is now live
           </h1>
         </div>
@@ -316,7 +358,7 @@
       <!--Product preview · How it works-->
       <div
         id="how_it_works"
-        class="product__preview md:w-[1120px] w-full md:h-[543px] h-[350px]  bg-cover bg-center md:pt-[48px] rounded-[24px] flex justify-center items-center pt-[16px] pb-[13px] md:py-[20px] box-border"
+        class="product__preview md:w-[1120px] w-full md:h-[543px] h-[350px] bg-cover bg-center md:pt-[48px] rounded-[24px] flex justify-center items-center pt-[16px] pb-[13px] md:py-[20px] box-border"
       >
         <div class="flex flex-col justify-center items-center">
           <img
@@ -346,7 +388,9 @@
               />
             </svg>
 
-            <h1 class="the__focusepulse__desktop__app text-[10px] font-semibold text-[#464174]">
+            <h1
+              class="the__focusepulse__desktop__app text-[10px] font-semibold text-[#464174]"
+            >
               THE FOCUSPULSE DESKTOP APP
             </h1>
           </div>
@@ -366,11 +410,13 @@
           class="md:flex-row flex flex-col justify-between items-center md:items-end gap-[12px] md:mb-[40px] mb-[28px]"
         >
           <div class="gap-[8px] md:w-[301px]">
-            <h1 class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]">
+            <h1
+              class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]"
+            >
               FEATURES
             </h1>
             <h1
-              class=" text-brand-dark text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px] w-[342px]"
+              class="text-brand-dark text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px] w-[342px]"
             >
               Make time for what matters.
             </h1>
@@ -427,7 +473,9 @@
               <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Focus sessions
               </h1>
-              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
+              <p
+                class="text-brand-paragraph font-medium text-[15] leading-[23px]"
+              >
                 Pick one task, set a timer, and give it your full attention.
                 Take a break when the session ends.
               </p>
@@ -475,7 +523,9 @@
               <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Time tracking
               </h1>
-              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
+              <p
+                class="text-brand-paragraph font-medium text-[15] leading-[23px]"
+              >
                 Log time by project as you work, so you can see what took an
                 hour without guessing later.
               </p>
@@ -523,7 +573,9 @@
               <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Clear insights
               </h1>
-              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
+              <p
+                class="text-brand-paragraph font-medium text-[15] leading-[23px]"
+              >
                 See when you do your best work and which projects take up the
                 most time in a weekly report.
               </p>
@@ -550,7 +602,9 @@
             <circle cx="3" cy="3" r="3" fill="#A9A4FF" />
           </svg>
 
-          <h1 class="little__title text-[12px] text-brand-details leading-[16xp] font-semibold">
+          <h1
+            class="little__title text-[12px] text-brand-details leading-[16xp] font-semibold"
+          >
             USER STORY
           </h1>
         </div>
@@ -635,7 +689,9 @@
         <div
           class="faq__title md:[w-33.33%] gap-[8px] flex flex-col justify-center md:justify-start items-start"
         >
-          <h1 class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]">
+          <h1
+            class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]"
+          >
             FAQ
           </h1>
           <h1
@@ -670,7 +726,9 @@
             <div
               class="faq__answer bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
+              <h1
+                class="text-brand-paragraph text-[15px] leading-[23px] font-medium"
+              >
                 Choose a task and set a timer. When it ends, take a break and
                 review how much time you spent on the task.
               </h1>
@@ -692,7 +750,9 @@
             <div
               class="faq__answer hidden bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
+              <h1
+                class="text-brand-paragraph text-[15px] leading-[23px] font-medium"
+              >
                 it works like this.
               </h1>
             </div>
@@ -713,7 +773,9 @@
             <div
               class="faq__answer hidden bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
+              <h1
+                class="text-brand-paragraph text-[15px] leading-[23px] font-medium"
+              >
                 it works like this.
               </h1>
             </div>
@@ -745,7 +807,9 @@
           </div>
           <div class="flex justify-center items-center gap-[10px]">
             <div class="flex justify-center items-center gap-[3px]">
-              <h1 class="text-brand-paragraph font-medium text-[13px] leading-[20px]">
+              <h1
+                class="text-brand-paragraph font-medium text-[13px] leading-[20px]"
+              >
                 X
               </h1>
               <svg
@@ -765,7 +829,9 @@
               </svg>
             </div>
             <div class="flex justify-center items-center gap-[3px]">
-              <h1 class="text-brand-paragraph font-medium text-[13px] leading-[20px]">
+              <h1
+                class="text-brand-paragraph font-medium text-[13px] leading-[20px]"
+              >
                 Linkdln
               </h1>
               <svg
@@ -789,7 +855,9 @@
         <div
           class="footer__promotions flex justify-start items-center w-full md:justify-end"
         >
-          <h1 class="text-brand-paragraph font-medium text-[12px] leading-[18px]">
+          <h1
+            class="text-brand-paragraph font-medium text-[12px] leading-[18px]"
+          >
             © 2026 FocusPulse. All rights reserved.
           </h1>
         </div>

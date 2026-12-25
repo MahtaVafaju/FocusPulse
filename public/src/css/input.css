@@ -32,13 +32,13 @@ html {
       rgba(247, 246, 255, 0.5),
       rgba(223, 224, 255, 0.5)
     ),
-    url("../../images/grid-backdrop.png "); /* آدرس عکست را اینجا بگذار */
+    url("../../images/grid-backdrop.png "); 
 }
 
 body.dark__mode {
   background-color: var(--color-brand-dark);
   color: white;
-  svg path{
+  svg path {
     stroke: var(--color-brand-details);
   }
   h1,
@@ -73,9 +73,9 @@ body.dark__mode {
   .features__wrapper {
     background-color: #f8f9fd;
     .features {
-      svg path{
-    stroke: var(--color-brand-primary);
-  }
+      svg path {
+        stroke: var(--color-brand-primary);
+      }
       h1 {
         color: var(--color-brand-dark);
       }
@@ -93,7 +93,7 @@ body.dark__mode {
   .faq__end {
     .faq__item .faq__question {
       h1 {
-        color: var(--color-brand-paragraph);
+        color: var(--color-brand-dark);
       }
       span {
         color: var(--color-brand-primary);
@@ -130,4 +130,75 @@ body.dark__mode {
       }
     }
   }
+}
+
+
+.theme-toggle {
+  --toggle-bg: #eeedf8;
+  --thumb-bg: #dfe0ff;
+  --icon-active: #15172b;
+  --icon-inactive: #9295aa;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 76px;
+  height: 42px;
+  padding: 10px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--toggle-bg);
+  cursor: pointer;
+  transition: background-color 250ms ease;
+}
+
+.theme-toggle__thumb {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--thumb-bg);
+  transition:
+    transform 250ms ease,
+    background-color 250ms ease;
+}
+
+.theme-toggle__icon {
+  position: relative;
+  z-index: 1;
+  width: 22px;
+  height: 22px;
+  color: var(--icon-inactive);
+  transition: color 250ms ease;
+}
+
+.theme-toggle__sun {
+  color: var(--icon-active);
+}
+
+body.dark__mode .theme-toggle {
+  --toggle-bg: #0e101b;
+  --thumb-bg: #303753;
+  --icon-active: #ffffff;
+  --icon-inactive: #788198;
+}
+
+body.dark__mode .theme-toggle__thumb {
+  transform: translateX(34px);
+}
+
+body.dark__mode .theme-toggle__sun {
+  color: var(--icon-inactive);
+}
+
+body.dark__mode .theme-toggle__moon {
+  color: var(--icon-active);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--color-brand-details);
+  outline-offset: 3px;
 }
