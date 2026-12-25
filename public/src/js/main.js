@@ -54,3 +54,10 @@ hamburger__menu.addEventListener("click", function () {
 });
 
 // ---------- Mobile Menu  ----------
+
+// ---------- Toggle Theme  ----------
+const theme__button = document.querySelector(".theme__button");
+theme__button.addEventListener("click", function(){
+  document.body.classList.toggle("dark__mode")
+})
+// ---------- Toggle Theme  ----------

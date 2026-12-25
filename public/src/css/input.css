@@ -1,15 +1,133 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand-primary: #4f46d0;
+  --color-brand-dark: #15172b;
+  --color-brand-surface: #f8f9fd;
+  --color-brand-border: #e8e8f1;
+  --color-brand-paragraph: #535770;
+  --color-brand-details: #cbc8ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 .faq__question__open {
-  background-color: #FAF9FF;
-  border: 1px solid #DDD9FD;
+  background-color: #faf9ff;
+  border: 1px solid #ddd9fd;
   border-bottom: 0;
   box-sizing: border-box;
-  border-radius: 14px 14px 0 0 ;
+  border-radius: 14px 14px 0 0;
 }
-.faq__icon__open{
+.faq__icon__open {
+  background-color: #efedff;
+  color: var(--color-brand-primary);
+  border-radius: 8px;
+}
+.product__preview {
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(247, 246, 255, 0.5),
+      rgba(223, 224, 255, 0.5)
+    ),
+    url("../../images/grid-backdrop.png "); /* آدرس عکست را اینجا بگذار */
+}
 
-    background-color: #EFEDFF ;
-    color: #4F46D0;
-    border-radius: 8px; 
+body.dark__mode {
+  background-color: var(--color-brand-dark);
+  color: white;
+  svg path{
+    stroke: var(--color-brand-details);
+  }
+  h1,
+  p {
+    color: var(--color-brand-surface);
+  }
+  header {
+    border-color: #282b50;
+  }
+  .product__preview {
+    background-image:
+      linear-gradient(
+        135deg,
+        rgba(40, 43, 80, 0.8) 0%,
+        rgba(196, 187, 252, 0.8) 100%
+      ),
+      url("../../images/grid-backdrop.png ");
+  }
+  .hero__intro__span {
+    color: rgb(191, 182, 255);
+  }
+  .hero__top__button {
+    color: var(--color-brand-primary);
+  }
+  .the__focusepulse__desktop__app {
+    color: var(--color-brand-surface);
+  }
+  a {
+    color: var(--color-brand-surface);
+  }
+
+  .features__wrapper {
+    background-color: #f8f9fd;
+    .features {
+      svg path{
+    stroke: var(--color-brand-primary);
+  }
+      h1 {
+        color: var(--color-brand-dark);
+      }
+      p {
+        color: var(--color-brand-paragraph);
+      }
+      .little__title {
+        color: var(--color-brand-primary);
+      }
+    }
+  }
+  .little__title {
+    color: var(--color-brand-details);
+  }
+  .faq__end {
+    .faq__item .faq__question {
+      h1 {
+        color: var(--color-brand-paragraph);
+      }
+      span {
+        color: var(--color-brand-primary);
+      }
+    }
+    .faq__item .faq__answer {
+      h1 {
+        color: var(--color-brand-paragraph);
+      }
+    }
+  }
+  .footer__wrapper {
+    border-color: #282b50;
+    background-color: #1d1c37;
+    footer {
+      h1 {
+        color: var(--color-brand-surface);
+      }
+    }
+  }
+
+  header {
+    .hamburger__menu path {
+      stroke: var(--color-brand-surface);
+    }
+    .mobile__menu__popup {
+      .mobile__menu__popup__bg {
+        background-color: var(--color-brand-surface);
+      }
+      .mobile__menu__items {
+        a {
+          color: var(--color-brand-dark);
+        }
+      }
+    }
+  }
 }

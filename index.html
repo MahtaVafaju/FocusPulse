@@ -14,7 +14,7 @@
   <body>
     <!--header-->
     <header
-      class="w-full h-[70px] md:h-[77px] flex justify-center items-center border-b border-[#E8E8F1] relative"
+      class="w-full h-[70px] md:h-[77px] flex justify-center items-center border-b border-brand-border relative"
     >
       <div
         class="flex justify-between items-center md:w-[1120px] w-full h-[inherit] md:gap-[20px] p-[24px] md:p-[0]"
@@ -25,31 +25,32 @@
             src="./public/images/logo.svg"
             alt="logo"
           />
-          <h1 class="font-bold text-[19px] text-[#15172B] leading-[24px]">
+          <h1 class="font-bold text-[19px] text-brand-dark leading-[24px]">
             FocusPulse
           </h1>
+          <button class="theme__button">Toggle theme</button>
         </div>
         <nav
           class="hidden md:flex justify-between items-center gap-[40px] w-[282px]"
         >
           <a
-            href="#"
-            class="text-[14px] font-medium leading-[20px] text-[#535770] capitalize"
+            href="#features"
+            class="text-[14px] font-medium leading-[20px] text-brand-paragraph capitalize"
             >features</a
           >
           <a
-            href="#"
-            class="text-[14px] font-medium leading-[20px] text-[#535770] capitalize"
+            href="#how_it_works"
+            class="text-[14px] font-medium leading-[20px] text-brand-paragraph capitalize"
             >how it works</a
           >
           <a
-            href="#"
-            class="text-[14px] font-medium leading-[20px] text-[#535770] capitalize"
+            href="#reviews"
+            class="text-[14px] font-medium leading-[20px] text-brand-paragraph capitalize"
             >reviwes</a
           >
         </nav>
         <div
-          class="hidden download__button w-[157px] h-[44px] bg-[#4F46D0] rounded-[12px] md:flex justify-center items-center"
+          class="hidden download__button w-[157px] h-[44px] bg-brand-primary rounded-[12px] md:flex justify-center items-center"
         >
           <a
             href="#"
@@ -94,21 +95,21 @@
           class="mobile__menu__popup menu__is__close md:hidden w-[100vw] h-auto px-[24px] absolute top-full -translate-y-[130%] right-0 left-0 flex justify-center items-center shadow-[5px 5px 25px #2b2b2b] transition-all duration-300 ease-linear"
         >
           <div
-            class="w-full h-full bg-[#FAF9FF] shadow-[0_8px_24px_rgba(21,23,43,0.08)] border border-[#DDD9FD] flex flex-col justify-center items-start rounded-[16px] shadow-[5px 5px 25px #2b2b2b] p-[20px] flex flex-col mt-[10px]"
+            class="mobile__menu__popup__bg w-full h-full bg-[#FAF9FF] shadow-[0_8px_24px_rgba(21,23,43,0.08)] border border-[#DDD9FD] flex flex-col justify-center items-start rounded-[16px] shadow-[5px 5px 25px #2b2b2b] p-[20px] flex flex-col mt-[10px]"
           >
             <nav class="w-full flex flex-col justify-center items-center">
               <div
-                class="flex justify-between items-center w-full py-[16px] box-border border-b border-[#EAE7FA] items-center"
+                class="mobile__menu__items flex justify-between items-center w-full py-[16px] box-border border-b border-[#EAE7FA] items-center"
               >
                 <a
                   href="#"
-                  class="capitalize text-[#15172B] font-medium text-[16px]"
+                  class="capitalize text-brand-dark font-medium text-[16px]"
                   >main page</a
                 >
 
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="w-6 h-6 text-[#4F46D0]"
+                  class="w-6 h-6 text-brand-primary"
                   viewBox="0 0 24 24"
                   fill="none"
                   aria-hidden="true"
@@ -123,17 +124,17 @@
                 </svg>
               </div>
               <div
-                class="flex justify-between items-center w-full py-[16px] border-b box-border border-[#EAE7FA] items-center"
+                class="mobile__menu__items flex justify-between items-center w-full py-[16px] border-b box-border border-[#EAE7FA] items-center"
               >
                 <a
                   href="#"
-                  class="capitalize text-[#15172B] font-medium text-[16px]"
+                  class="capitalize text-brand-dark font-medium text-[16px]"
                   >features</a
                 >
 
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="w-6 h-6 text-[#4F46D0]"
+                  class="w-6 h-6 text-brand-primary"
                   viewBox="0 0 24 24"
                   fill="none"
                   aria-hidden="true"
@@ -148,17 +149,17 @@
                 </svg>
               </div>
               <div
-                class="flex justify-between items-center w-full py-[16px] border-b box-border border-[#EAE7FA] items-center"
+                class="mobile__menu__items flex justify-between items-center w-full py-[16px] border-b box-border border-[#EAE7FA] items-center"
               >
                 <a
                   href="#"
-                  class="capitalize text-[#15172B] font-medium text-[16px]"
+                  class="capitalize text-brand-dark font-medium text-[16px]"
                   >how it works</a
                 >
 
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="w-6 h-6 text-[#4F46D0]"
+                  class="w-6 h-6 text-brand-primary"
                   viewBox="0 0 24 24"
                   fill="none"
                   aria-hidden="true"
@@ -173,17 +174,17 @@
                 </svg>
               </div>
               <div
-                class="flex justify-between items-center w-full py-[16px] border-b  box-border border-[#EAE7FA] items-center"
+                class="flex justify-between mobile__menu__items items-center w-full py-[16px] border-b box-border border-[#EAE7FA] "
               >
                 <a
                   href="#"
-                  class="capitalize text-[#15172B] font-medium text-[16px]"
+                  class="capitalize text-brand-dark font-medium text-[16px]"
                   >reviews
                 </a>
 
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="w-6 h-6 text-[#4F46D0]"
+                  class="w-6 h-6 text-brand-primary"
                   viewBox="0 0 24 24"
                   fill="none"
                   aria-hidden="true"
@@ -199,7 +200,7 @@
               </div>
             </nav>
             <div
-              class="rounded-[16px] bg-[#4F46D0] flex justify-center items-center py-[14px] w-full mt-[16px] box-border"
+              class="rounded-[16px] bg-brand-primary flex justify-center items-center py-[14px] w-full mt-[16px] box-border"
             >
               <a
                 href="#"
@@ -233,24 +234,24 @@
             <circle cx="3" cy="3" r="3" fill="#6366F1" />
           </svg>
 
-          <h1 class="font-semibold text-[#453AB9] text-[12px] leading-[18px]">
+          <h1 class="hero__top__button font-semibold text-[#453AB9] text-[12px] leading-[18px]">
             v2.0 is now live
           </h1>
         </div>
         <div class="w-full">
           <h1
-            class="text-[#15172B] font-bold md:text-[80px] text-[48px] leading-[47px] md:leading-[82px] text-center"
+            class="text-brand-dark font-bold md:text-[80px] text-[48px] leading-[47px] md:leading-[82px] text-center"
           >
             Find your focus.<br />
             <span
-              class="text-[#4F46D0] font-bold md:text-[80px] text-[48px] leading-[47px] md:leading-[82px] text-center"
+              class="hero__intro__span text-brand-primary font-bold md:text-[80px] text-[48px] leading-[47px] md:leading-[82px] text-center"
               >Own your time.</span
             >
           </h1>
         </div>
         <div class="w-full md:w-[580px] md:h-[56px]">
           <p
-            class="text-[#535770] font-medium text-[12px] md:text-[18px] leading-[25px] md:leading-[28px] text-center"
+            class="text-brand-paragraph font-medium text-[12px] md:text-[18px] leading-[25px] md:leading-[28px] text-center"
           >
             A calmer way to work. Run focus sessions, track your time, and see
             where your attention goes.
@@ -260,7 +261,7 @@
           class="hero__intro__last__button w-full md:w-[322px] h-[44px] flex justify-center"
         >
           <div
-            class="w-[190px] md:w-[250px] h-[44px] bg-[#4F46D0] rounded-[12px] flex justify-center md:gap-x-[5px] gap-x-[10px] items-center px-[16px] py-[12px]"
+            class="w-[190px] md:w-[250px] h-[44px] bg-brand-primary rounded-[12px] flex justify-center md:gap-x-[5px] gap-x-[10px] items-center px-[16px] py-[12px]"
           >
             <a
               href="#"
@@ -289,7 +290,7 @@
           >
             <a
               href="#"
-              class="capitalize text-[14px] leading-[20px] font-semibold text-[#15172B]"
+              class="capitalize text-[14px] leading-[20px] font-semibold text-brand-dark"
             >
               see preview
             </a>
@@ -314,7 +315,8 @@
       <!--Hero introduction-->
       <!--Product preview · How it works-->
       <div
-        class="product__preview md:w-[1120px] w-full md:h-[543px] h-[350px] bg-gradient-to-r from-[#F7F6FF] to-[#DFE0FF] bg-cover bg-center md:pt-[48px] rounded-[24px] flex justify-center items-center pt-[16px] pb-[13px] md:py-[20px] box-border"
+        id="how_it_works"
+        class="product__preview md:w-[1120px] w-full md:h-[543px] h-[350px]  bg-cover bg-center md:pt-[48px] rounded-[24px] flex justify-center items-center pt-[16px] pb-[13px] md:py-[20px] box-border"
       >
         <div class="flex flex-col justify-center items-center">
           <img
@@ -344,7 +346,7 @@
               />
             </svg>
 
-            <h1 class="text-[10px] font-semibold text-[#464174]">
+            <h1 class="the__focusepulse__desktop__app text-[10px] font-semibold text-[#464174]">
               THE FOCUSPULSE DESKTOP APP
             </h1>
           </div>
@@ -356,24 +358,25 @@
     <!--hero-->
     <!--features-->
     <div
-      class="features__wrapper w-full h-[925px] md:h-[567px] py-[56px] px-[24px] md:py-[88px] md:px-0 bg-[#F8F9FD]"
+      id="features"
+      class="features__wrapper w-full h-[925px] md:h-[567px] py-[56px] px-[24px] md:py-[88px] md:px-0 bg-brand-surface"
     >
       <div class="features w-full h-full md:w-[1120px] border-black mx-[auto]">
         <div
           class="md:flex-row flex flex-col justify-between items-center md:items-end gap-[12px] md:mb-[40px] mb-[28px]"
         >
           <div class="gap-[8px] md:w-[301px]">
-            <h1 class="text-[#4F46D0] text-[12px] font-semibold leading-[16px]">
+            <h1 class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]">
               FEATURES
             </h1>
             <h1
-              class="text-[#15172B] text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px] w-[342px]"
+              class=" text-brand-dark text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px] w-[342px]"
             >
               Make time for what matters.
             </h1>
           </div>
           <p
-            class="text-[#535770] text-[16px] font-medium leading-[24px] w-[342px] md:w-[312px]"
+            class="text-brand-paragraph text-[16px] font-medium leading-[24px] w-[342px] md:w-[312px]"
           >
             Everything you need to focus, track time, and understand how you
             work.
@@ -383,7 +386,7 @@
           class="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-5 justify-center justify-items-center"
         >
           <div
-            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-[#E8E8F1] gap-[16px]"
+            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-brand-border gap-[16px]"
           >
             <div class="flex justify-between">
               <div
@@ -421,17 +424,17 @@
               </div>
             </div>
             <div>
-              <h1 class="text-[#15172B] font-bold text-[20] leading-[26px]">
+              <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Focus sessions
               </h1>
-              <p class="text-[#535770] font-medium text-[15] leading-[23px]">
+              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
                 Pick one task, set a timer, and give it your full attention.
                 Take a break when the session ends.
               </p>
             </div>
           </div>
           <div
-            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-[#E8E8F1] gap-[16px]"
+            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-brand-border gap-[16px]"
           >
             <div class="flex justify-between">
               <div
@@ -469,17 +472,17 @@
               </div>
             </div>
             <div>
-              <h1 class="text-[#15172B] font-bold text-[20] leading-[26px]">
+              <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Time tracking
               </h1>
-              <p class="text-[#535770] font-medium text-[15] leading-[23px]">
+              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
                 Log time by project as you work, so you can see what took an
                 hour without guessing later.
               </p>
             </div>
           </div>
           <div
-            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-[#E8E8F1] gap-[16px]"
+            class="w-[342px] h-[199px] p-[20px] rounded-[16px] border border-brand-border gap-[16px]"
           >
             <div class="flex justify-between">
               <div
@@ -517,10 +520,10 @@
               </div>
             </div>
             <div>
-              <h1 class="text-[#15172B] font-bold text-[20] leading-[26px]">
+              <h1 class="text-brand-dark font-bold text-[20] leading-[26px]">
                 Clear insights
               </h1>
-              <p class="text-[#535770] font-medium text-[15] leading-[23px]">
+              <p class="text-brand-paragraph font-medium text-[15] leading-[23px]">
                 See when you do your best work and which projects take up the
                 most time in a weekly report.
               </p>
@@ -547,7 +550,7 @@
             <circle cx="3" cy="3" r="3" fill="#A9A4FF" />
           </svg>
 
-          <h1 class="text-[12px] text-[#CBC8FF] leading-[16xp] font-semibold">
+          <h1 class="little__title text-[12px] text-brand-details leading-[16xp] font-semibold">
             USER STORY
           </h1>
         </div>
@@ -571,7 +574,7 @@
               Maya Chen
             </h1>
             <h2
-              class="text-[13px] text-[#CBC8FF] leading-[18xp] font-medium capitalize"
+              class="text-[13px] text-brand-details leading-[18xp] font-medium capitalize"
             >
               Independent product designer
             </h2>
@@ -623,6 +626,7 @@
     <!--Testimonial-->
     <!--FAQ-->
     <div
+      id="reviews"
       class="faq__wrapper w-full h-[511px] md:h-[424px] px-[24px] md:px-0 md:pt-[96px] md:pb-[88px] py-[56px] md:py-0"
     >
       <div
@@ -631,16 +635,16 @@
         <div
           class="faq__title md:[w-33.33%] gap-[8px] flex flex-col justify-center md:justify-start items-start"
         >
-          <h1 class="text-[#4F46D0] text-[12px] font-semibold leading-[16px]">
+          <h1 class="little__title text-brand-primary text-[12px] font-semibold leading-[16px]">
             FAQ
           </h1>
           <h1
-            class="text-[#15172B] text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px]"
+            class="text-brand-dark text-[36px] md:text-[48px] font-bold leading-[40px] md:leading-[52px]"
           >
             Good to know.
           </h1>
           <p
-            class="text-[#535770] text-[16px] font-medium leading-[24px] w-[342px]"
+            class="text-brand-paragraph text-[16px] font-medium leading-[24px] w-[342px]"
           >
             A few quick answers before you get started.
           </p>
@@ -653,20 +657,20 @@
               class="faq__question faq__question__open w-full md:w-[736px] border border-[#DDD9FD] bg-[#ffffff] flex justify-between rounded-[14px] px-[14px] py-[12px] gap-[12px]"
             >
               <h1
-                class="text-[#15172B] text-[16px] leading-[24px] font-semibold"
+                class="text-brand-dark text-[16px] leading-[24px] font-semibold"
               >
                 How does a focus session work?
               </h1>
 
               <span
-                class="faq__icon faq__icon__open w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-[#535770] flex justify-center items-centerr"
+                class="faq__icon faq__icon__open w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-brand-paragraph flex justify-center items-centerr"
                 >-</span
               >
             </div>
             <div
               class="faq__answer bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-[#535770] text-[15px] leading-[23px] font-medium">
+              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
                 Choose a task and set a timer. When it ends, take a break and
                 review how much time you spent on the task.
               </h1>
@@ -681,14 +685,14 @@
               </h1>
 
               <span
-                class="faq__icon w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-[#535770] flex justify-center items-center"
+                class="faq__icon w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-brand-paragraph flex justify-center items-center"
                 >+</span
               >
             </div>
             <div
               class="faq__answer hidden bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-[#535770] text-[15px] leading-[23px] font-medium">
+              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
                 it works like this.
               </h1>
             </div>
@@ -702,14 +706,14 @@
               </h1>
 
               <span
-                class="faq__icon w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-[#535770] flex justify-center items-center"
+                class="faq__icon w-[28px] h-[28px] text-[28px] leading-[28px] font-light text-brand-paragraph flex justify-center items-center"
                 >+</span
               >
             </div>
             <div
               class="faq__answer hidden bg-[#FAF9FF] border-t-0 border box-border border-[#DDD9FD] w-full md:w-[736px] flex justify-between rounded-bl-[14px] rounded-br-[14px] pb-[16px] pl-[18px] pr-[56px] gap-[12px]"
             >
-              <h1 class="text-[#535770] text-[15px] leading-[23px] font-medium">
+              <h1 class="text-brand-paragraph text-[15px] leading-[23px] font-medium">
                 it works like this.
               </h1>
             </div>
@@ -721,10 +725,10 @@
     <!--FAQ-->
     <!--footer-->
     <div
-      class="footer__wrapper w-full bg-[#F8F9FD] border-t border-[#E8E8F1] flex justify-center items-center"
+      class="footer__wrapper w-full bg-brand-surface border-t border-brand-border flex justify-center items-center"
     >
       <footer
-        class="w-full md:w-[1120px] h-[119px] md:h-[85px] border-t border-[#E8E8F1] p-[24px] md:px-0 md:py-[20px] flex flex-col justify-center items-center gap-[8px] md:flex-row md:justify-between"
+        class="w-full md:w-[1120px] h-[119px] md:h-[85px] p-[24px] md:px-0 md:py-[20px] flex flex-col justify-center items-center gap-[8px] md:flex-row md:justify-between"
       >
         <div
           class="footer__logo__links flex justify-between items-center w-full h-full"
@@ -735,13 +739,13 @@
               src="./public/images/logo.svg"
               alt="logo"
             />
-            <h1 class="font-bold text-[17px] text-[#15172B] leading-[22px]">
+            <h1 class="font-bold text-[17px] text-brand-dark leading-[22px]">
               FocusPulse
             </h1>
           </div>
           <div class="flex justify-center items-center gap-[10px]">
             <div class="flex justify-center items-center gap-[3px]">
-              <h1 class="text-[#535770] font-medium text-[13px] leading-[20px]">
+              <h1 class="text-brand-paragraph font-medium text-[13px] leading-[20px]">
                 X
               </h1>
               <svg
@@ -761,7 +765,7 @@
               </svg>
             </div>
             <div class="flex justify-center items-center gap-[3px]">
-              <h1 class="text-[#535770] font-medium text-[13px] leading-[20px]">
+              <h1 class="text-brand-paragraph font-medium text-[13px] leading-[20px]">
                 Linkdln
               </h1>
               <svg
@@ -785,7 +789,7 @@
         <div
           class="footer__promotions flex justify-start items-center w-full md:justify-end"
         >
-          <h1 class="text-[#535770] font-medium text-[12px] leading-[18px]">
+          <h1 class="text-brand-paragraph font-medium text-[12px] leading-[18px]">
             © 2026 FocusPulse. All rights reserved.
           </h1>
         </div>
